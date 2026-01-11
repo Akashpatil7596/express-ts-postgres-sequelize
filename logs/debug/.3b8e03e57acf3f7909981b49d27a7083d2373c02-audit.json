@@ -1,0 +1,30 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "/Users/trilokn-6/Documents/Akash/projects/trilokn/truckmatch-backend/logs/debug/.3b8e03e57acf3f7909981b49d27a7083d2373c02-audit.json",
+    "files": [
+        {
+            "date": 1765434254120,
+            "name": "/Users/trilokn-6/Documents/Akash/projects/trilokn/truckmatch-backend/logs/debug/2025-12-11.log",
+            "hash": "871662ea9942073899dc73d75806684f6eb79be83cf663c7d86a8629ae4f5b05"
+        },
+        {
+            "date": 1765527659161,
+            "name": "/Users/trilokn-6/Documents/Akash/projects/trilokn/truckmatch-backend/logs/debug/2025-12-12.log",
+            "hash": "b114dc11102ce77d5d023cffb1925c072715c8f198487e34a9ba2ac2ca42074a"
+        },
+        {
+            "date": 1765874308964,
+            "name": "/Users/trilokn-6/Documents/Akash/projects/trilokn/truckmatch-backend/logs/debug/2025-12-16.log",
+            "hash": "6fbbeeaef7e0be448d1a2b844d6a426eef4a6f8b583c69d432dd60438ef5c63a"
+        },
+        {
+            "date": 1766029284811,
+            "name": "/Users/trilokn-6/Documents/Akash/projects/trilokn/truckmatch-backend/logs/debug/2025-12-18.log",
+            "hash": "d313ee033c4dbe869c0c98a94ba71634745c330409df8d59ca3f00c290b55a63"
+        }
+    ],
+    "hashType": "sha256"
+}
